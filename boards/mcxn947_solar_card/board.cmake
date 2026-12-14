@@ -30,7 +30,7 @@ elseif(CONFIG_SOC_MCXN947_CPU1)
 endif()
 
 # Pyocd support added with the NXP.MCXN947_DFP.17.0.0.pack CMSIS Pack
-board_runner_args(pyocd "--target=mcxn947")
+board_runner_args(pyocd "--target=mcxn947vnl")
 board_runner_args(pyocd "--frequency=5000000")
 
 # Probe-RS support
