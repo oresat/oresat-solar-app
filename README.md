@@ -58,6 +58,8 @@ Alternatively, flashing or debugging can be done with [pyOCD](github.com/pyocd/p
 However, it can be added via a [device family pack](https://support.arm.com/documentation/109350/v6/CMSIS/Basic-concepts/CMSIS-Pack) (DFP). Installing DFPs is accomplished using `cpackget`,
 a command line Open-CMSIS-Pack package installer.
 
+If you haven't already, install or upgrade to the latest version of pyOCD (>=0.47.0).
+
 ##### Setting up cpackget and Downloading the DFP
 
 Go to the [releases page](https://github.com/Open-CMSIS-Pack/cpackget/releases) and download a stable version. Extract and copy the `cpackget` executable into a location on your path.
